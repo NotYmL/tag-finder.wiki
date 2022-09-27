@@ -33,7 +33,7 @@ def addF(name, tag, token):
         json={"username": name, "discriminator": tag}
     )
 
-    if(res.status_code == 429): #if program is sending too many requests to discord sleep for 20s and call recursion
+    if(res.status_code == 429): #if program is sending too many requests sleep for 20s and call recursion
         time.sleep(20)
         addF(name, tag, token)
     else:
