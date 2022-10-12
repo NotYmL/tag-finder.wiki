@@ -1,14 +1,14 @@
 Discord tag finder is a tool made for finding someone's tag by username.
 
-## Time formula
+# Time formula
 
-#### multi-normal and normal:
-Time spent = user's Tag * sleep [s]
+## multi-normal and normal:
+![L](https://latex.codecogs.com/svg.image?\inline&space;\huge&space;{&space;Tiem&space;=&space;Tag&space;\times&space;Sleep}) 
 
 ___max time 13h = 9999 * 5___
 
-#### multi threaded:
-Time spent = user's Tag/Number of tokens * sleep [s]
+## multi threaded:
+![L](https://latex.codecogs.com/svg.image?\inline&space;\huge&space;{&space;Tiem&space;=&space;\frac{Tag&space;\times&space;Sleep}{Toksns}}) 
 
 # Brakedown
 configuration
